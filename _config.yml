@@ -6,8 +6,8 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Haoxi LI (李昊翕)"
-description              : "CSE, HKUST "
+title                    : "Haoxi Li (李昊翕)"
+description              : "CSE, HKUST"
 repository               : "Tom111-lhx/tom111-lhx.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -21,13 +21,14 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Haoxi LI"
+  name             : "Haoxi Li (李昊翕)"
   avatar           : "images/profile_new.png"
-  bio              : "PhD Student, The Hong Kong University of Science and Technology"
+  bio              : "Ph.D. Candidate in Computer Science, HKUST"
   location         : "Hong Kong, China"
   employer         :
+  cv               : "files/Haoxi_Li_CV.pdf"
   pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=zVSdKpoAAAAJ&hl=zh-CN"
+  googlescholar    : "https://scholar.google.com/citations?user=zVSdKpoAAAAJ"
   email            : "hligb@connect.ust.hk"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
@@ -37,13 +38,13 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "https://github.com/Tom111-lhx"
+  github           : "Tom111-lhx"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : # "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "https://www.linkedin.com/in/haoxi-li-38a119242/?skipRedirect=true"
+  linkedin         : "haoxi-li-38a119242"
   dblp             : # "https://dblp.org/pid/xx/xxxx.html"
   orcid            : "https://orcid.org/0009-0008-3703-6935"
   pinterest        :
@@ -51,7 +52,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "https://x.com/li_haoxi"
+  twitter          : "li_haoxi"
   vine             :
   weibo            :
   xing             :
