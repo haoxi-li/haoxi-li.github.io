@@ -8,7 +8,7 @@
 # Site Settings
 title                    : "Haoxi Li (李昊翕)"
 description              : "CSE, HKUST"
-repository               : "Tom111-lhx/tom111-lhx.github.io"
+repository               : "haoxi-li/haoxi-li.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -38,7 +38,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "Tom111-lhx"
+  github           : "haoxi-li"
   google_plus      :
   keybase          :
   instagram        :

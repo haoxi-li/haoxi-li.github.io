@@ -28,7 +28,7 @@ redirect_from:
   <div class="hero-links">
     <a class="hero-link-primary" href="files/Haoxi_Li_CV.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> CV (PDF)</a>
     <a href="https://scholar.google.com/citations?user=zVSdKpoAAAAJ" target="_blank" rel="noopener"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
-    <a href="https://github.com/Tom111-lhx" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+    <a href="https://github.com/haoxi-li" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
     <a href="https://www.linkedin.com/in/haoxi-li-38a119242/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
     <a href="mailto:hligb@connect.ust.hk"><i class="fas fa-envelope"></i> Email</a>
   </div>
@@ -208,7 +208,7 @@ redirect_from:
     </p>
     <div class="pub-links">
       <a href="https://arxiv.org/abs/2610.36925" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> arXiv</a>
-      <a href="https://github.com/Tom111-lhx/Dwell" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+      <a href="https://github.com/haoxi-li/Dwell" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
     </div>
   </div>
 </div>
